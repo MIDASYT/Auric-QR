@@ -1,11 +1,18 @@
 # Auric QR — sitio público oficial
 
-Sitio de descarga: https://midasyt.github.io/Auric-QR/ . Guía de instalación: https://midasyt.github.io/Auric-QR/instalar.html .
+Sitio web público de Auric QR: https://midasyt.github.io/Auric-QR/  
+Guía de instalación: https://midasyt.github.io/Auric-QR/instalar.html
 
-Este repositorio **público** contiene los archivos necesarios para presentar Auric QR mediante GitHub Pages: `index.html`, `instalar.html`, `style.css`, `assets/` y sus workflows públicos de QA. El código fuente de las aplicaciones de Windows y Android se mantiene fuera de esta web.
+## Contenido del repositorio
 
-Las descargas instalables se habilitan únicamente cuando hay un EXE o APK oficial en GitHub Releases de `MIDASYT/Auric-QR`. El instalador de Windows no es el código fuente de la aplicación; el APK Android continúa sujeto a publicación y pruebas.
+Este repositorio contiene los archivos públicos que necesita el sitio de GitHub Pages: páginas HTML, estilos, recursos visuales, tipografías y comprobaciones automatizadas del sitio. El código de la web es público por diseño. No almacenar aquí el proyecto nativo de Windows o Android, paquetes completos de la aplicación, claves de firma ni documentación privada de desarrollo.
 
-La interfaz visual adopta el diseño oficial de la familia, cuya referencia es AuricTurrets. Las webs AuricAI y AuricCode se publican en Firebase Hosting (no en sus repositorios de trabajo privados), mientras que Auric QR mantiene GitHub Pages.
+## Descargas oficiales
 
-Para informar de errores, indica sistema operativo, versión instalada y mensaje de instalación; nunca compartas contraseñas ni credenciales.
+Las versiones instalables se publican como archivos adjuntos de GitHub Releases. La publicación actual es **Auric QR 1.0.8**, con instaladores para Windows y Android. Las páginas del sitio muestran las descargas oficiales disponibles; no presentar compilaciones de prueba como versiones definitivas.
+
+## Comprobación del sitio
+
+El workflow de calidad realiza comprobaciones en navegador de escritorio y móvil, verifica los elementos principales, la carga de imágenes y el desbordamiento horizontal, y guarda capturas como artefactos temporales de GitHub Actions.
+
+Para informar de un problema, indica el sistema operativo, la versión instalada y el mensaje que aparece. Nunca compartas contraseñas ni credenciales.
